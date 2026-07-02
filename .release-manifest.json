@@ -1,0 +1,10 @@
+{
+  "pod_name": "ADPWebSDK",
+  "variant": "websdk",
+  "version": "1.0.0",
+  "source_git_commit": "0f1539a3c3941abe0adb8c41cd2a5d8a63b60f33",
+  "source_git_branch": "V4.4",
+  "artifact_sha256": "9d60ea8b0b293e9e1bf4187d1e6f2cd86708426fa71f7a48d91989b4bf614e4a",
+  "bundle_sha256": "",
+  "created_at": "2026-07-02T00:56:57Z"
+}

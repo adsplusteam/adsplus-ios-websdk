@@ -1,0 +1,6 @@
+framework module ADPWebSDK {
+  umbrella header "ADPWebSDK-umbrella.h"
+
+  export *
+  module * { export * }
+}
